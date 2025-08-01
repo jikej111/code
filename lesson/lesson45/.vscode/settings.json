@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "functional": "cpp",
+        "cstring": "cpp",
+        "memory": "cpp",
+        "ctime": "cpp",
+        "iostream": "cpp",
+        "fstream": "cpp",
+        "unordered_map": "cpp"
+    }
+}
